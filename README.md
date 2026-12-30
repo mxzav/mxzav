@@ -61,20 +61,23 @@ I build digital products, explore emerging technology, and bring ideas to life t
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/mxzav/solaris"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mxzav&repo=solaris&hide_border=true&bg_color=071426&title_color=67E8F9&icon_color=818CF8&text_color=DCEBFA" /></a>
-
-**SOLARIS**  
-A team-focused web project built around collaboration and shared workflows.
-
-</td>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
 <a href="https://github.com/mxzav/AstroKids"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mxzav&repo=AstroKids&hide_border=true&bg_color=071426&title_color=67E8F9&icon_color=818CF8&text_color=DCEBFA" /></a>
 
-**AstroKids**  
-An educational project with a space-inspired experience.
+**AstroKids: Outpost Command**  
+A browser-based space mission simulator for young learners, combining resource management, NASA open-data concepts, and interactive science storytelling.
+
+</td>
+<td width="42%" valign="top">
+
+### MORE IN THE WORKSHOP
+
+I also work on web platforms, SaaS concepts, team tools, and creative experiments.
+
+Some projects are private or still in development, so their source code is not publicly exposed.
+
+<a href="https://github.com/mxzav?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0B5CAD?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
